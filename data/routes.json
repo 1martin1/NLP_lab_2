@@ -1,0 +1,12 @@
+{
+  "айгир": {
+    "distance": 12,
+    "elevation": 900,
+    "difficulty": "medium"
+  },
+  "зюраткуль": {
+    "distance": 8,
+    "elevation": 300,
+    "difficulty": "easy"
+  }
+}
