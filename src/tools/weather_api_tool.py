@@ -1,8 +1,9 @@
+import os
+
 import requests
 from typing import Dict, Optional
 
-#API_KEY = os.getenv("WEATHER_API_KEY")
-API_KEY ="f2fcafa45ae692a24b5d6d977dae3eb9"
+API_KEY = os.getenv("WEATHER_API_KEY", "f2fcafa45ae692a24b5d6d977dae3eb9")
 
 
 def geocode_city(city: str) -> Optional[Dict[str, float]]:

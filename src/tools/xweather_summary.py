@@ -6,8 +6,8 @@ from requests.adapters import HTTPAdapter
 
 import os
 
-CLIENT_ID = os.getenv("XWEATHER_CLIENT_ID", "")
-CLIENT_SECRET = os.getenv("XWEATHER_CLIENT_SECRET", "")
+CLIENT_ID = os.getenv("XWEATHER_CLIENT_ID", "3tfxDnam5YLirkpPEzSML")
+CLIENT_SECRET = os.getenv("XWEATHER_CLIENT_SECRET", "NlMpeUTAXmHPNyqzKLAUC6fZvXGGjMZntGIlOVGm")
 
 BASE_URL = "https://data.api.xweather.com/conditions/summary/"
 

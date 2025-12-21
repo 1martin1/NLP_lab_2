@@ -1,7 +1,15 @@
 # Быстрый запуск
 
 1. Загрузить зависимости из requirements.txt
+```bash
+pip install -r requirements.txt
+```
+
 2. Запустить main.py
+
+```bash
+python main.py
+```
 
 # Архитектура мультиагентной системы
 
